@@ -2,7 +2,7 @@
 #include <string>
 #include <cmath>
 #include <windows.h>
-
+//ddd
 using namespace std;
 
 int main()
